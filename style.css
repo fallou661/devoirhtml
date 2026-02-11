@@ -1,0 +1,91 @@
+body{
+    margin : 0;
+    padding : 0;
+    background-color: rgb(218, 228, 228);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: white;
+    padding: 10px;
+    height: 100px;
+}
+.header_logo{
+    display: flex;
+    gap : 40px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    Text-transform: uppercase;
+}
+.divbut{
+    padding: 10px;
+    background-color: red;
+    margin-left: 3%;
+}
+.heading{
+    margin-left: 3%;
+}
+.p{
+    margin-left: 3%;
+}
+.divbutt{
+    padding: 10px;
+    border: solid red 2px;
+    color: red;
+}
+section{
+    background-color: white;
+    padding: 40px 40px;
+}
+.droite{
+    margin-left: 60%;
+    margin-top: -405px;
+}
+.heading2{
+    text-align: center;
+    margin-bottom: 200px;
+}
+.f{
+    display: flex;
+    margin-left: 3%;
+    gap: 20px;
+}
+.content{
+}
+.content-right{
+    max-width: 50%;
+    justify-content: right;
+    float: right;
+    margin-top: 85px;
+}
+.ph{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.photo1{
+    text-align: center;
+}.c{
+    display: flex;
+}
+.copyright{
+    margin-left: 50%;
+}
+.button{
+    margin-bottom: 90px;
+}
